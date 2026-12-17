@@ -1,0 +1,23 @@
+export const profile = {
+  name: "Anurag Sahoo",
+  firstName: "Anurag",
+  role: "Full Stack Developer",
+  photo: "/anurag.jpeg",
+  course: "B.Tech",
+  college: "Ajay binay institute of technology,Cuttack",
+  year: "2026",
+  email: "sahooanurag2005@gmail.com",
+  phone: "+91-7205983114",
+  linkedin: "https://www.linkedin.com/in/anurag-sahoo-55a561352",
+  github: "https://github.com/Anuragsahoo2005",
+  whatsapp: "917205983114",
+    about:
+    "I specialize in building beautiful, responsive, and performance-focused web applications using modern tools like React.js, Node.js, Tailwind CSS, and MongoDB.",
+  goal: "Excited to build real-world impactful apps",
+    location: "Jagatsinghpur, Odisha",
+      dob: "2nd April, 2005",
+  at: "Basandara",
+  po: "Basandara",
+  dist: "Jagatsinghpur",
+  pin: "754111",
+};
